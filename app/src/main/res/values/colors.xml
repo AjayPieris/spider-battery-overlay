@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Dark Palette -->
+    <color name="bg_obsidian">#0C0F16</color>
+    <color name="surface_base">#131722</color>
+    <color name="surface_card">#1A202E</color>
+    <color name="surface_card_elevated">#232B3D</color>
+
+    <!-- Brand Accents -->
+    <color name="spider_red">#E62429</color>
+    <color name="spider_red_container">#4B1216</color>
+    <color name="spider_red_on_container">#FFDAD9</color>
+    <color name="web_blue">#60A5FA</color>
+    <color name="web_blue_container">#1E3A5F</color>
+
+    <!-- Semantic Colors -->
+    <color name="status_green">#22C55E</color>
+    <color name="status_green_bg">#163322</color>
+    <color name="status_amber">#F59E0B</color>
+    <color name="status_amber_bg">#362811</color>
+    <color name="status_inactive_bg">#222836</color>
+
+    <!-- Text & Outlines -->
+    <color name="text_primary">#F3F4F6</color>
+    <color name="text_secondary">#9CA3AF</color>
+    <color name="outline_subtle">#2E374B</color>
+    <color name="white">#FFFFFF</color>
+</resources>
+

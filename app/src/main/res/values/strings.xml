@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SpiderBatteryOverlay</string>
+    <string name="subtitle_control_panel">Spider-Man Web Overlay &amp; Live Battery Telemetry</string>
+
+    <string name="status_overlay_active">Overlay Active</string>
+    <string name="status_overlay_stopped">Overlay Inactive</string>
+
+    <string name="section_permissions">Permissions</string>
+    <string name="overlay_permission_title">Display over other apps</string>
+    <string name="overlay_permission_granted">Granted — overlay can draw above apps</string>
+    <string name="overlay_permission_missing">Required to render the battery overlay</string>
+    <string name="btn_grant_overlay">Grant Overlay Permission</string>
+
+    <string name="notification_permission_title">Notifications (Android 13+)</string>
+    <string name="notification_permission_granted">Granted — foreground status visible</string>
+    <string name="notification_permission_missing">Recommended to display persistent service notification</string>
+    <string name="btn_grant_notification">Grant Notification Permission</string>
+
+    <string name="section_overlay_control">Overlay Service</string>
+    <string name="switch_overlay_title">Enable Spider Overlay</string>
+    <string name="switch_overlay_hint_ready">Starts the background foreground service</string>
+    <string name="switch_overlay_hint_running">Running in top-right status bar area</string>
+    <string name="switch_overlay_hint_missing_perm">Grant Display over other apps first</string>
+
+    <string name="section_battery_status">Live Battery Status</string>
+    <string name="battery_percent_placeholder">--%</string>
+    <string name="battery_percent_format">%1$d%%</string>
+    <string name="battery_status_reading">Reading battery telemetry…</string>
+    <string name="battery_status_charging">Charging</string>
+    <string name="battery_status_discharging">Discharging</string>
+    <string name="battery_status_full">Fully Charged</string>
+    <string name="battery_source_format">Power source: %1$s</string>
+    <string name="battery_source_battery">Battery</string>
+    <string name="battery_source_ac">AC Adapter</string>
+    <string name="battery_source_usb">USB</string>
+    <string name="battery_source_wireless">Wireless</string>
+    <string name="battery_source_dock">Dock</string>
+    <string name="battery_source_unknown">External</string>
+
+    <string name="section_overlay_calibration">Position, Size &amp; Safety</string>
+    <string name="btn_reset">Reset</string>
+    <string name="x_offset_format">X Offset (from right): %1$d dp</string>
+    <string name="y_offset_format">Y Offset (from top): %1$d dp</string>
+    <string name="scale_format">Size / Scale: %1$.2fx</string>
+    <string name="opacity_format">Opacity: %1$d%%</string>
+    <string name="auto_hide_landscape_title">Auto-hide in Landscape</string>
+    <string name="auto_hide_landscape_hint">Hides overlay automatically during fullscreen videos &amp; games</string>
+    <string name="position_hint">Anchored near the top-right battery icon. Changes apply live.</string>
+
+    <string name="section_preview_test">Preview &amp; Test Mode</string>
+    <string name="badge_mode_live">LIVE</string>
+    <string name="badge_mode_test">TEST MODE</string>
+    <string name="switch_test_mode_title">Enable Test Mode</string>
+    <string name="switch_test_mode_hint">Simulate battery states without draining your phone</string>
+    <string name="test_battery_format">Simulated Battery: %1$d%%</string>
+    <string name="switch_test_charging_title">Simulate Charging</string>
+    <string name="switch_test_charging_hint">Loops the upward web-climbing animation</string>
+    <string name="btn_replay_web_snap">Replay Web Snap</string>
+    <string name="msg_replay_snap_triggered">Replaying low-battery web snap animation.</string>
+
+    <string name="msg_overlay_perm_required">Please grant "Display over other apps" permission first.</string>
+    <string name="msg_open_settings">Settings</string>
+    <string name="msg_notification_perm_settings">Enable notifications in app settings if prompt does not appear.</string>
+
+    <string name="notification_channel_name">Spider Battery Overlay</string>
+    <string name="notification_channel_desc">Keeps the Spider Battery Overlay active in the status bar area.</string>
+    <string name="notification_title">Spider Battery Overlay Active</string>
+    <string name="notification_text_active">Battery: %1$d%% • %2$s</string>
+    <string name="notification_text_test_active">Test Mode: %1$d%% • %2$s</string>
+    <string name="notification_text_paused">Battery: %1$d%% • Drawing paused (screen off)</string>
+    <string name="notification_text_landscape_hidden">Battery: %1$d%% • Hidden in landscape</string>
+    <string name="notification_action_stop">Stop</string>
+</resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SpiderBatteryOverlay" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/spider_red</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/spider_red_container</item>
+        <item name="colorOnPrimaryContainer">@color/spider_red_on_container</item>
+
+        <item name="colorSecondary">@color/web_blue</item>
+        <item name="colorOnSecondary">@color/bg_obsidian</item>
+        <item name="colorSecondaryContainer">@color/web_blue_container</item>
+        <item name="colorOnSecondaryContainer">@color/text_primary</item>
+
+        <item name="android:colorBackground">@color/bg_obsidian</item>
+        <item name="colorSurface">@color/surface_base</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/surface_card_elevated</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorSurfaceContainer">@color/surface_card</item>
+        <item name="colorSurfaceContainerHigh">@color/surface_card_elevated</item>
+
+        <item name="colorOutline">@color/outline_subtle</item>
+        <item name="colorOutlineVariant">@color/outline_subtle</item>
+    </style>
+</resources>
+
